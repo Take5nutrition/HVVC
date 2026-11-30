@@ -4182,3 +4182,7 @@ a.staff-card:hover .staff-card__more { color: #fff; }
   .sch-deadline { padding: 22px 20px; }
   .sch-deadline .btn { width: 100%; justify-content: center; }
 }
+
+/* Team pages are drawn from data/teams.json after the page loads. Hold a
+   screen's worth of space until then so the section below doesn't jump. */
+main[data-team-page]:empty { min-height: 100vh; }

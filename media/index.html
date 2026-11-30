@@ -11,16 +11,16 @@
   <meta property="og:description" content="HVVC Media - Photo gallery and media uploads for Happy Valley Volleyball Club." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Happy Valley Volleyball Club" />
-  <meta property="og:image" content="img/hero-16u-team.jpg" />
+  <meta property="og:image" content="https://www.hvvcvolleyballclub.com/img/hero-16u-team.jpg" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="description" content="HVVC Media - Photo gallery and media uploads for Happy Valley Volleyball Club." />
   <title>Media - HVVC</title>
   <link rel="stylesheet" href="css/reset.css" />
   <link rel="stylesheet" href="css/style.css?v=3" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900&family=JetBrains+Mono:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
   <script>document.documentElement.classList.add("mode-"+(true?"tryouts":"in-season"));</script>
   <!-- Google Analytics - replace G-XXXXXXXXXX with your Measurement ID -->
   <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -32,7 +32,7 @@
   <!-- NAVBAR -->
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
-      <a href="/" class="navbar__logo"><img src="img/logo.png" alt="HVVC" class="logo-img" /><span class="logo-sub">Happy Valley Volleyball Club</span></a>
+      <a href="/" class="navbar__logo"><img src="img/logo.png" alt="HVVC" class="logo-img" width="200" height="168" /><span class="logo-sub">Happy Valley Volleyball Club</span></a>
       <nav class="navbar__links" id="navLinks">
         <a href="/">Home</a>
         <a href="/about-us/">About</a>
@@ -48,6 +48,8 @@
       <button class="navbar__burger" id="burger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
     </div>
   </header>
+
+  <main id="main">
   <div class="scroll-progress"></div>
   <button class="back-to-top" aria-label="Back to top">&uarr;</button>
 
@@ -180,11 +182,13 @@
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="container">
       <div class="footer__top">
         <div class="footer__brand">
-          <div class="navbar__logo"><img src="img/logo.png" alt="HVVC" class="logo-img" /><span class="logo-sub">Happy Valley Volleyball Club</span></div>
+          <div class="navbar__logo"><img src="img/logo.png" alt="HVVC" class="logo-img" width="200" height="168" /><span class="logo-sub">Happy Valley Volleyball Club</span></div>
           <p class="footer__tagline">Developing Players. Building People. Every Season.</p>
           <div class="footer__social">
             <a href="https://instagram.com/hvvc_volleyball" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>

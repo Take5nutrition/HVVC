@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://take5nutrition.github.io/HVVC/index.html</loc><priority>1.0</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/about.html</loc><priority>0.8</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/programs.html</loc><priority>0.8</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/teams.html</loc><priority>0.8</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/coaches.html</loc><priority>0.7</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/investment.html</loc><priority>0.7</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/media.html</loc><priority>0.6</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/contact.html</loc><priority>0.8</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-16-1.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-16-2.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-14-1.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-14-2.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-12-1.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-12-2.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/team-10u.html</loc><priority>0.5</priority></url>
-  <url><loc>https://take5nutrition.github.io/HVVC/schedule.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/teams/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/program-club-teams/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/program-academy/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/program-open-gyms/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/programs/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/about-us/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/coaches/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/investment/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/scholarships/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/faq/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/events/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/schedule/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.hvvcvolleyballclub.com/contact/</loc><priority>0.8</priority></url>
 </urlset>

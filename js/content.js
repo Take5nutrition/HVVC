@@ -543,7 +543,7 @@ window.HVVC = (function () {
     <div class="dk-section__bg"></div>
     <div class="dk-split__inner">
       <div class="dk-split__photo-wrap">
-        <img src="${escapeHtml(photo)}" alt="${escapeHtml(name)} Team Photo" class="dk-split__img" loading="lazy" />
+        <img src="${escapeHtml(photo)}" alt="${escapeHtml(name)} Team Photo" class="dk-split__img" fetchpriority="high" />
         <div class="dk-split__photo-overlay"></div>
       </div>
       <div class="dk-split__text-col">
