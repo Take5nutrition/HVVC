@@ -306,6 +306,13 @@ body.dark-mode .navbar.scrolled .nav-dropdown__menu { background: #0a0a0a; }
 }
 .navbar__links.mobile-open a { font-size: 1.1rem; padding: 14px 20px; }
 .navbar__links.mobile-open a::after { display: none; }
+/* Phone menu: the top-bar button (Watch on Hudl) is hidden on small screens, so it closes out the menu instead */
+.navbar__links-cta { display: none; }
+.navbar__links.mobile-open .navbar__links-cta {
+  display: flex; justify-content: center; margin: 18px 20px 0; padding: 14px 20px;
+  background: var(--pink); color: #fff; border-radius: var(--radius-full);
+  font-family: var(--font-body); font-size: 1rem; font-weight: 700; letter-spacing: .04em;
+}
 
 /* ---------- HERO ---------- */
 .hero {
